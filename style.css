@@ -1,0 +1,103 @@
+body {
+  font-size: arial, sans-serif;
+  height: 100vh;
+  background: linear-gradient(135deg, rgb(128, 12, 89), blue) 0 0 / 100% 100% fixed;
+  color: white;
+  text-align: center;
+  margin: 0;
+}
+
+.container {
+  max-width: 1000px;
+  text-align: center;
+  width: 70%;
+  margin: auto;
+
+}
+
+h4 {
+  margin: auto;
+  padding: auto;
+}
+
+progress {
+  width: 90%;
+  height: 10px;
+}
+
+#card {
+  background: #fff;
+  color: #000;
+  border-radius: 10px;
+  width: 70%;
+  margin: auto;
+}
+
+#card p {
+  padding: 0 0 30px 0;
+  margin: auto;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  max-width: 400px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 5px;
+}
+
+select {
+  position: absolute;
+  top: 10px;
+  max-width: 100px;
+}
+
+#course {
+  left: 10px;
+}
+
+#lang {
+  right: 10px;
+}
+
+@media (max-width: 1400px) {
+  .container {
+    width: 80%;
+  }
+
+  #card {
+    width: 90%;
+  }
+
+  h2 {
+    padding-block: 30px 30px;
+    margin-block: 30px 0;
+  }
+}
+
+@media (max-width: 200px) {
+  .container {
+    width: 90%;
+  }
+
+  select {
+    left: 50% !important;
+    translate: -50%;
+  }
+
+  #course {
+    top: 35px;
+    min-width: 90%;
+  }
+
+  h1 {
+    margin-top: 75px;
+  }
+}
+
+@media (1000px > width > 700px) {
+  #course {
+    font-size: 14px;
+  }
+}
